@@ -2,10 +2,6 @@
 
 A comprehensive, production-ready dashboard application built with React.js, featuring advanced authentication, real-time notifications, analytics, and complete CRUD operations. This project showcases modern frontend development practices and enterprise-level features.
 
-![Dashboard Preview](https://via.placeholder.com/800x400/3b82f6/ffffff?text=Advanced+Mini+Dashboard+System)
-
-> **📖 Want to learn how to build this yourself?** Check out our comprehensive [BUILD_GUIDE.md](./BUILD_GUIDE.md) that teaches you step-by-step from static components to a fully dynamic application!
-
 ## 🚀 Features
 
 ### Core Functionality
